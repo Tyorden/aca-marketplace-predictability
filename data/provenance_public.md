@@ -1,0 +1,43 @@
+# Provenance of the public build (data/county_public.csv), run 2026-10-12
+
+Built by scripts/00_build_from_public.py from the files below, all public; the raw
+downloads are cached in data/raw_public/ and are not deposited.
+
+## Files
+- ACS B27001: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27001.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:55:10 GMT; 3,222 county rows kept; sha256 of the kept rows 926dee2663547b7f3f76336b4d6ca13599bd9686efd40004798fb0fb6cf6f56c
+- ACS C27001A: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001a.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows 72702a050e315b7134273f31b66a1523740078728d3bf8b138912a6c4553b8a3
+- ACS C27001B: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001b.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows f2c02818e8c30f2bacdbd89c7dec1cfcf4179b0a5451847450e58341807e574a
+- ACS C27001C: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001c.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows b956861f156b95c7ad2636a03f6d837e13ce6eb1d37c586835b0ac2db0cc0d1f
+- ACS C27001D: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001d.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows 6d79491abde46adf58240e7cda818a71e899ddca622b0d18bd7f4def0a452355
+- ACS C27001E: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001e.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows 3bac314a76ba1c6d35bf5bea43b4742dd84fea0cc7c04de5b3252edb0d112497
+- ACS C27001F: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001f.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows a33bd8a51568ba1d7a47be4eec3bda9aba353cf851a4d6475acbde6fce0bd368
+- ACS C27001G: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001g.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:01 GMT; 3,222 county rows kept; sha256 of the kept rows b5019fc8c3f47921bc9ea324f10fc3fd503742f06d8b183bdf9018b60f97452e
+- ACS C27001H: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001h.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:02 GMT; 3,222 county rows kept; sha256 of the kept rows c1cc8f2dc9de7eb0f7be437972468edef38c88e882ffb0f3b4ba505a94560ea2
+- ACS C27001I: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27001i.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:02 GMT; 3,222 county rows kept; sha256 of the kept rows 52032dd41a18ef4dfa79c64f7e75f2e7485c40133509f95ca663ccaf0467434d
+- ACS B27020: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27020.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:55:15 GMT; 3,222 county rows kept; sha256 of the kept rows 67a0586195b116bf707cf5cbd8274860aadaaee3a322056738bf5a312d4b9b9a
+- ACS B18135: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b18135.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:52:09 GMT; 3,222 county rows kept; sha256 of the kept rows 9418fcd35e74c1923bc3e2e9965a164f0d040fcc5041fdf6804249215402cbbe
+- ACS B27019: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27019.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:55:15 GMT; 3,222 county rows kept; sha256 of the kept rows 0e340d12a998fdad5c58d0de75a65e25af50cd292690d4586b0eb70c1b54b692
+- ACS B27011: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27011.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:55:13 GMT; 3,222 county rows kept; sha256 of the kept rows a951a7f11d2a2443e2bfe81b17d0fc71eb0183bd2bc8d1839ecc0ffcf80f8988
+- ACS C27012: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27012.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:03 GMT; 3,222 county rows kept; sha256 of the kept rows ab55ee3563d1a68a5e7ba4532b2816f84d754e67f1cbfef63b2e3d16d20e2606
+- ACS B27015: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-b27015.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:55:14 GMT; 3,222 county rows kept; sha256 of the kept rows 0f28f152c37bd71d74731a31f4db33ae4729ff056dfc24c8aac592548d96dbcf
+- ACS C27016: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27016.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:04 GMT; 3,222 county rows kept; sha256 of the kept rows f8caebdf8626a52469194732ac66fabd1f8f069d5ddd8e8f39578d65744f5c15
+- ACS C27004: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27004.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:02 GMT; 3,222 county rows kept; sha256 of the kept rows 70191040b5d975ba529060605a8645cb627f0694f3432ac428f55d0a9fee83f5
+- ACS C27005: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27005.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:02 GMT; 3,222 county rows kept; sha256 of the kept rows 4d8377af2745a587c324dcf5ca45e66f272533e3de963eabe76e5edb072ada7e
+- ACS C27006: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27006.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:02 GMT; 3,222 county rows kept; sha256 of the kept rows 255d464fc422d2af5d6ec5123642732409e42f885f71d1f9600aafb1a34998f1
+- ACS C27007: https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/5YRData/acsdt5y2023-c27007.dat; downloaded 2026-10-12; Last-Modified Thu, 31 Oct 2024 14:56:03 GMT; 3,222 county rows kept; sha256 of the kept rows ad5ca013145c5be9429f729a640322c13114794285dec3487fe214303ca7f493
+- plan-attributes PUF: https://download.cms.gov/marketplace-puf/2026/plan-attributes-puf.zip; downloaded 2026-10-12; Last-Modified Mon, 10 Aug 2026 14:01:54 GMT; member plan-attributes-puf.csv; 22,059 rows; sha256 954e697885efcb709aed0be1de14075afe11704bf3447372960d08c879950af2
+- service-area PUF: https://download.cms.gov/marketplace-puf/2026/service-area-puf.zip; downloaded 2026-10-12; Last-Modified Mon, 10 Aug 2026 14:02:14 GMT; member service-area-puf.csv; 8,820 rows; sha256 eb2d7d18b6c4b9a6124e7841862c5f51384511840791ac30a72f98a248b7817f
+- plan universe: 4,044 individual-market medical standard components, 4,044 sold on the exchange, 4,044 after removing child-only plans
+- service areas: 6,752 individual-market medical rows (52 whole-state rows expanded to every county of the state); 9,748 (issuer, service area, county) pairs
+
+## Rules
+- plan year 2026; ACS 2019-2023 five-year estimates, county rows
+- states: the 30 HealthCare.gov states of plan year 2026 (28 FFM plus AR and OR as SBE-FP; KFF State Health Facts, State Health Insurance Marketplace Types, 2026); the PUF state set was checked against this list
+- a plan is an individual-market, non-dental standard component sold on the exchange (excluding child-only plans); it is offered in a county when its service area lists the county (in full or in part) or covers the whole state
+- Expanded Bronze is folded into bronze; metal and plan-type shares are over plan_count
+- issuer_count: distinct issuers with an individual-market, non-dental service area covering the county (Service Area PUF alone); issuer_count_qhp: distinct issuers among the counted plans
+- features: each share over its own universe (total population, ages 19-64, ages 26 and over, household population, poverty universe); log_population is the log of the total population
+
+## Counts
+- counties 2,055; states 30; plan_count varies within 26 of 30 states
+- plan_count min 8, median 43, max 215; issuer_count mean 3.71, max 13

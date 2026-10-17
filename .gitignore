@@ -1,0 +1,7 @@
+# scripts/00_build_from_public.py caches the PUF zips and the ACS county rows here (about 14 MB); never committed
+data/raw_public/
+# local push instructions for the author; not part of the repository
+PUSH_STEPS.md
+__pycache__/
+*.pyc
+.DS_Store
