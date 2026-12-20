@@ -2,8 +2,7 @@
 
 Code, data and results for the paper "Can demographics predict the insurance market? A
 leave-one-state-out evaluation of county-level prediction of Affordable Care Act Marketplace
-structure" (Tyler Satchel Orden, independent researcher, 2026; manuscript prepared for journal
-submission).
+structure" (Tyler Satchel Orden, independent researcher, 2026).
 
 ## What the study does
 
